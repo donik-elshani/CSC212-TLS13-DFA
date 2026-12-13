@@ -1,0 +1,34 @@
+TLS 1.3 DFA data run
+Total events: 30
+0. START -> q0
+1. ClientHello -> q1
+2. ServerHello -> q2
+3. EncryptedExtensions -> q3
+4. Certificate -> q4
+5. CertificateVerify -> q5
+6. ServerFinished -> q6
+7. ClientFinished -> q7
+8. ApplicationData -> q7
+9. ApplicationData -> q7
+10. ApplicationData -> q7
+11. ApplicationData -> q7
+12. ApplicationData -> q7
+13. ApplicationData -> q7
+14. ApplicationData -> q7
+15. ApplicationData -> q7
+16. ApplicationData -> q7
+17. ApplicationData -> q7
+18. ApplicationData -> q7
+19. ApplicationData -> q7
+20. ApplicationData -> q7
+21. ApplicationData -> q7
+22. ApplicationData -> q7
+23. ApplicationData -> q7
+24. ApplicationData -> q7
+25. ApplicationData -> q7
+26. ApplicationData -> q7
+27. ApplicationData -> q7
+28. ApplicationData -> q7
+29. ApplicationData -> q7
+30. ApplicationData -> q7
+Accepted: True
